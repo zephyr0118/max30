@@ -1,0 +1,8 @@
+dayIndex,phase,title,type,duration,isRest,note,videoUrl
+1,1,Cardio Challenge,cardio,30,false,挑战有氧,
+2,1,Tabata Power,power,30,false,塔巴塔爆发力,
+3,1,Sweat Intervals,sweat,30,false,流汗间歇,
+4,1,Tabata Power,power,30,false,再次爆发力,
+5,1,Friday Fight Round 1,fight,45,false,星期五搏击第一轮,
+6,1,Rest or Pulse,recovery,20,true,休息或 Pulse,
+7,1,休息,rest,0,true,完全休息,

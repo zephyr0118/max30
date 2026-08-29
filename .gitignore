@@ -1,0 +1,33 @@
+# Dependencies and Expo caches
+**/node_modules/
+**/.expo/
+**/.metro-health-check*
+**/dist/
+**/web-build/
+**/expo-env.d.ts
+
+# Android and Gradle generated files
+**/.gradle/
+**/build/
+**/local.properties
+*.apk
+*.aab
+*.keystore
+
+# Logs and local tooling files
+*.log
+thread*.txt
+*.tsbuildinfo
+.DS_Store
+
+# Local secrets and signing material
+.env*.local
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Preserve the previous nested Git metadata locally without publishing it.
+.mobile-git-history/
